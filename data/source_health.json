@@ -2,21 +2,21 @@
   "sources": {
     "haodanku": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-05T21:52:07.441301+00:00",
+      "last_checked_at": "2026-12-06T10:17:02.113005+00:00",
       "last_error": null,
       "last_error_at": "2026-12-02T02:11:21.016493+00:00",
       "last_status": "OK",
-      "last_success_at": "2026-12-05T21:52:07.441301+00:00"
+      "last_success_at": "2026-12-06T10:17:02.113005+00:00"
     },
     "maishou": {
       "consecutive_failures": 1,
-      "last_checked_at": "2026-12-05T21:52:07.441301+00:00",
+      "last_checked_at": "2026-12-06T10:17:02.113005+00:00",
       "last_error": "NO_MATCH",
-      "last_error_at": "2026-12-05T21:52:07.441301+00:00",
+      "last_error_at": "2026-12-06T10:17:02.113005+00:00",
       "last_status": "NO_MATCH",
-      "last_success_at": "2026-12-05T21:52:07.441301+00:00"
+      "last_success_at": "2026-12-06T10:17:02.113005+00:00"
     }
   },
-  "updated_at": "2026-12-05T21:52:07.441301+00:00",
+  "updated_at": "2026-12-06T10:17:02.113005+00:00",
   "version": 1
 }
