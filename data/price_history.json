@@ -159,8 +159,22 @@
         "source_product_id": "RVokDxQfZt0VY5wCreWUMt6-OJzVevmu08Qg9z5JF8r",
         "status": "OK"
       }
+    ],
+    "vivo_x200s_12_512_jd": [
+      {
+        "canonical_sku": null,
+        "checked_at": "2026-12-19T07:50:09.698572+00:00",
+        "confidence": "PRODUCT_PAGE_PRICE",
+        "effective_price": 3956.0,
+        "monitoring_price": 3956.0,
+        "price": 3956.0,
+        "provider_stable_id": "3UIh1QzvHusFn6BmGA",
+        "source": "maishou",
+        "source_product_id": "MOQFWhF3njZeFTihkRYXeFTihgyM3Q_3UIh1QzvHusFn6BmGA",
+        "status": "OK"
+      }
     ]
   },
-  "updated_at": "2026-12-18T08:08:36.551488+00:00",
+  "updated_at": "2026-12-19T07:50:09.698572+00:00",
   "version": 2
 }
