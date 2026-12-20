@@ -2,21 +2,21 @@
   "sources": {
     "haodanku": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-19T15:27:14.847946+00:00",
+      "last_checked_at": "2026-12-20T08:01:08.737898+00:00",
       "last_error": null,
       "last_error_at": "2026-12-02T02:11:21.016493+00:00",
       "last_status": "OK",
-      "last_success_at": "2026-12-19T15:27:14.847946+00:00"
+      "last_success_at": "2026-12-20T08:01:08.737898+00:00"
     },
     "maishou": {
-      "consecutive_failures": 2,
-      "last_checked_at": "2026-12-19T15:27:14.847946+00:00",
-      "last_error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v1/homepage/searchList (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7f4b5dcafdd0>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
-      "last_error_at": "2026-12-19T15:27:14.847946+00:00",
-      "last_status": "SOURCE_ERROR",
-      "last_success_at": "2026-12-19T07:50:09.698572+00:00"
+      "consecutive_failures": 1,
+      "last_checked_at": "2026-12-20T08:01:08.737898+00:00",
+      "last_error": "NO_MATCH",
+      "last_error_at": "2026-12-20T08:01:08.737898+00:00",
+      "last_status": "NO_MATCH",
+      "last_success_at": "2026-12-20T08:01:08.737898+00:00"
     }
   },
-  "updated_at": "2026-12-19T15:27:14.847946+00:00",
+  "updated_at": "2026-12-20T08:01:08.737898+00:00",
   "version": 1
 }
