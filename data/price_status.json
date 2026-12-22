@@ -3,18 +3,18 @@
     "cuktech_ad653c_jd": {
       "accepted_sample": false,
       "canonical_sku": "100068768088",
-      "checked_at": "2026-12-21T19:47:54.496072+00:00",
+      "checked_at": "2026-12-22T08:48:49.910866+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 39529,
+      "data_age_seconds": 86384,
       "detail": {
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v3/goods/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7f6851a23a90>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v3/goods/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7fc13bb1b8d0>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
         "mapped_goods_id_b": "3nmugCitgMCAZO0wcs",
         "stage": "verified_mapping_detail"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-21T19:47:34.069467+00:00",
+      "last_checked_at": "2026-12-22T08:48:29.229552+00:00",
       "last_success_at": "2026-12-21T08:48:44.845352+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -29,45 +29,47 @@
       "title": null
     },
     "cuktech_ad653c_tmall": {
-      "accepted_sample": false,
+      "accepted_sample": true,
       "canonical_sku": null,
-      "checked_at": "2026-12-21T19:48:10.226378+00:00",
-      "confidence": "UNVERIFIED",
-      "coupon": null,
-      "data_age_seconds": 39529,
+      "checked_at": "2026-12-22T08:48:54.119512+00:00",
+      "confidence": "PRODUCT_PAGE_PRICE",
+      "coupon": 0.0,
+      "data_age_seconds": 0,
       "detail": {
-        "error": "ReadTimeout: HTTPSConnectionPool(host='v3.api.haodanku.com', port=443): Read timed out. (read timeout=12)"
+        "note": "Haodanku detail does not expose enough SKU attributes to prove the requested variant.",
+        "price_scope": "product_page",
+        "variant_verified": false
       },
-      "effective_price": null,
+      "effective_price": 108.0,
       "events": [],
-      "last_checked_at": "2026-12-21T19:47:34.069467+00:00",
-      "last_success_at": "2026-12-21T08:48:44.845352+00:00",
-      "monitoring_price": null,
+      "last_checked_at": "2026-12-22T08:48:29.229552+00:00",
+      "last_success_at": "2026-12-22T08:48:29.229552+00:00",
+      "monitoring_price": 108.0,
       "original_price": null,
       "platform": "taobao",
-      "price": null,
+      "price": 108.0,
       "product_id": "cuktech_ad653c_tmall",
-      "shop": null,
+      "shop": "CUKTECH酷态科旗舰店",
       "source": "haodanku",
-      "source_product_id": null,
-      "source_status": "SOURCE_ERROR",
-      "status": "SOURCE_ERROR",
-      "title": null
+      "source_product_id": "wbBo9N4Sgt30zgMuoxDTbtd-OJzVevmu08Qg9z5JF8r",
+      "source_status": "OK",
+      "status": "OK",
+      "title": "【CUKTECH酷态科】PD快充65W氮化镓多口充电器BBJ"
     },
     "vivo_x200s_12_512_jd": {
       "accepted_sample": false,
       "canonical_sku": null,
-      "checked_at": "2026-12-21T19:48:30.286779+00:00",
+      "checked_at": "2026-12-22T08:49:14.361435+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 39529,
+      "data_age_seconds": 86384,
       "detail": {
-        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v1/homepage/searchList (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7f6851a23ed0>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v1/homepage/searchList (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7fc13bb1b190>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
         "stage": "family_search"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-21T19:47:34.069467+00:00",
+      "last_checked_at": "2026-12-22T08:48:29.229552+00:00",
       "last_success_at": "2026-12-21T08:48:44.845352+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -82,6 +84,6 @@
       "title": null
     }
   },
-  "updated_at": "2026-12-21T19:47:34.069467+00:00",
+  "updated_at": "2026-12-22T08:48:29.229552+00:00",
   "version": 2
 }
