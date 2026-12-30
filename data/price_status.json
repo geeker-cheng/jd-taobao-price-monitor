@@ -3,16 +3,16 @@
     "cuktech_ad653c_jd": {
       "accepted_sample": false,
       "canonical_sku": "100068768088",
-      "checked_at": "2026-12-30T09:15:57.557230+00:00",
+      "checked_at": "2026-12-30T17:39:29.354850+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 55169,
+      "data_age_seconds": 85381,
       "detail": {
         "errors": [
-          "Jx8CO9GFGZU2AFBTBo432AFBTBo438_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:55', 'errors': []}",
-          "hd4KVC5N4yYCSLscrbQNCSLscrbQN4_3xcjcDDVDGKSVJmQFn: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:56', 'errors': []}",
-          "Jx8CO9GFGZU2Ayh5eM8v2Ayh5eM8v8_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:56', 'errors': []}",
-          "8YQrR1IEI7MIBC47bIGLIBC47bIGLQ_391fhWgEXxrB4zqSXI: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:57', 'errors': []}"
+          "Jx8CO9GFGZU2AFBTBo432AFBTBo438_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-31 01:39:27', 'errors': []}",
+          "hd4KVC5N4yYCSLhPSXoCCSLhPSXoC4_3xcjcDDVDGKSVJmQFn: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-31 01:39:28', 'errors': []}",
+          "Jx8CO9GFGZU2AyihbsWA2AyihbsWA8_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-31 01:39:28', 'errors': []}",
+          "8YQrR1IEI7MIBCQ1pDaaIBCQ1pDaaQ_391fhWgEXxrB4zqSXI: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-31 01:39:29', 'errors': []}"
         ],
         "mapped_goods_id_b": "3nmugCitgMCAZO0wcs",
         "observed_candidates": [],
@@ -20,7 +20,7 @@
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
+      "last_checked_at": "2026-12-30T17:39:26.772760+00:00",
       "last_success_at": "2026-12-29T17:56:25.354114+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -37,7 +37,7 @@
     "cuktech_ad653c_tmall": {
       "accepted_sample": true,
       "canonical_sku": null,
-      "checked_at": "2026-12-30T09:16:01.237424+00:00",
+      "checked_at": "2026-12-30T17:39:32.862800+00:00",
       "confidence": "PRODUCT_PAGE_PRICE",
       "coupon": 0.0,
       "data_age_seconds": 0,
@@ -48,8 +48,8 @@
       },
       "effective_price": 108.0,
       "events": [],
-      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
-      "last_success_at": "2026-12-30T09:15:54.404562+00:00",
+      "last_checked_at": "2026-12-30T17:39:26.772760+00:00",
+      "last_success_at": "2026-12-30T17:39:26.772760+00:00",
       "monitoring_price": 108.0,
       "original_price": null,
       "platform": "taobao",
@@ -57,7 +57,7 @@
       "product_id": "cuktech_ad653c_tmall",
       "shop": "CUKTECH酷态科旗舰店",
       "source": "haodanku",
-      "source_product_id": "2v6yvA2hot0yn9WFaNeSDtD-OJzVevmu08Qg9z5JF8r",
+      "source_product_id": "RKvzOv3CZt5aavQhreWUMt6-OJzVevmu08Qg9z5JF8r",
       "source_status": "OK",
       "status": "OK",
       "title": "【CUKTECH酷态科】PD快充65W氮化镓多口充电器BBJ"
@@ -65,17 +65,17 @@
     "vivo_x200s_12_512_jd": {
       "accepted_sample": false,
       "canonical_sku": null,
-      "checked_at": "2026-12-30T09:16:01.889693+00:00",
+      "checked_at": "2026-12-30T17:39:33.576896+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 779229,
+      "data_age_seconds": 809441,
       "detail": {
         "matched_search_candidates": 0,
         "stage": "family_search"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
+      "last_checked_at": "2026-12-30T17:39:26.772760+00:00",
       "last_success_at": "2026-12-21T08:48:44.845352+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -90,6 +90,6 @@
       "title": null
     }
   },
-  "updated_at": "2026-12-30T09:15:54.404562+00:00",
+  "updated_at": "2026-12-30T17:39:26.772760+00:00",
   "version": 2
 }
