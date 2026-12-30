@@ -1,37 +1,43 @@
 {
   "products": {
     "cuktech_ad653c_jd": {
-      "accepted_sample": true,
+      "accepted_sample": false,
       "canonical_sku": "100068768088",
-      "checked_at": "2026-12-29T17:56:26.613477+00:00",
-      "confidence": "EXACT_SKU_PRICE",
-      "coupon": 0.0,
-      "data_age_seconds": 0,
+      "checked_at": "2026-12-30T09:15:57.557230+00:00",
+      "confidence": "UNVERIFIED",
+      "coupon": null,
+      "data_age_seconds": 55169,
       "detail": {
-        "goods_id_b": "3nmugCitgMCAZO0wcs",
-        "provider_mapping_verified": true,
-        "self_operated": true
+        "errors": [
+          "Jx8CO9GFGZU2AFBTBo432AFBTBo438_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:55', 'errors': []}",
+          "hd4KVC5N4yYCSLscrbQNCSLscrbQN4_3xcjcDDVDGKSVJmQFn: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:56', 'errors': []}",
+          "Jx8CO9GFGZU2Ayh5eM8v2Ayh5eM8v8_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:56', 'errors': []}",
+          "8YQrR1IEI7MIBC47bIGLIBC47bIGLQ_391fhWgEXxrB4zqSXI: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2026-12-30 17:15:57', 'errors': []}"
+        ],
+        "mapped_goods_id_b": "3nmugCitgMCAZO0wcs",
+        "observed_candidates": [],
+        "reason": "The verified Maishou stable identity could not be recovered. No other candidate was substituted."
       },
-      "effective_price": 78.0,
+      "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-29T17:56:25.354114+00:00",
+      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
       "last_success_at": "2026-12-29T17:56:25.354114+00:00",
-      "monitoring_price": 78.0,
-      "original_price": 78.0,
+      "monitoring_price": null,
+      "original_price": null,
       "platform": "jd",
-      "price": 78.0,
+      "price": null,
       "product_id": "cuktech_ad653c_jd",
-      "shop": "CUKTECH酷态科京东自营旗舰店",
+      "shop": null,
       "source": "maishou",
-      "source_product_id": "Jx8AO9GFGZU2AyJNX3iF2AFBTBo438_3nmugCitgMCAZO0wcs",
-      "source_status": "OK",
-      "status": "OK",
-      "title": "CUKTECH酷态科65W氮化镓充电器Type-C多口充电头快充适用60W苹果18华为小米三星/MacbookNeo/笔记本电脑"
+      "source_product_id": null,
+      "source_status": "MAPPED_ENTITY_NOT_FOUND",
+      "status": "MAPPED_ENTITY_NOT_FOUND",
+      "title": null
     },
     "cuktech_ad653c_tmall": {
       "accepted_sample": true,
       "canonical_sku": null,
-      "checked_at": "2026-12-29T17:56:30.007980+00:00",
+      "checked_at": "2026-12-30T09:16:01.237424+00:00",
       "confidence": "PRODUCT_PAGE_PRICE",
       "coupon": 0.0,
       "data_age_seconds": 0,
@@ -42,8 +48,8 @@
       },
       "effective_price": 108.0,
       "events": [],
-      "last_checked_at": "2026-12-29T17:56:25.354114+00:00",
-      "last_success_at": "2026-12-29T17:56:25.354114+00:00",
+      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
+      "last_success_at": "2026-12-30T09:15:54.404562+00:00",
       "monitoring_price": 108.0,
       "original_price": null,
       "platform": "taobao",
@@ -51,7 +57,7 @@
       "product_id": "cuktech_ad653c_tmall",
       "shop": "CUKTECH酷态科旗舰店",
       "source": "haodanku",
-      "source_product_id": "yyjOgApSRtNRXQMtoqmTvtA-OJzVevmu08Qg9z5JF8r",
+      "source_product_id": "2v6yvA2hot0yn9WFaNeSDtD-OJzVevmu08Qg9z5JF8r",
       "source_status": "OK",
       "status": "OK",
       "title": "【CUKTECH酷态科】PD快充65W氮化镓多口充电器BBJ"
@@ -59,17 +65,17 @@
     "vivo_x200s_12_512_jd": {
       "accepted_sample": false,
       "canonical_sku": null,
-      "checked_at": "2026-12-29T17:56:30.659890+00:00",
+      "checked_at": "2026-12-30T09:16:01.889693+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 724060,
+      "data_age_seconds": 779229,
       "detail": {
         "matched_search_candidates": 0,
         "stage": "family_search"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-29T17:56:25.354114+00:00",
+      "last_checked_at": "2026-12-30T09:15:54.404562+00:00",
       "last_success_at": "2026-12-21T08:48:44.845352+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -84,6 +90,6 @@
       "title": null
     }
   },
-  "updated_at": "2026-12-29T17:56:25.354114+00:00",
+  "updated_at": "2026-12-30T09:15:54.404562+00:00",
   "version": 2
 }
