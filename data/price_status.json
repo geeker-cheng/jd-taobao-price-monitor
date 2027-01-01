@@ -3,24 +3,18 @@
     "cuktech_ad653c_jd": {
       "accepted_sample": false,
       "canonical_sku": "100068768088",
-      "checked_at": "2026-12-31T17:51:57.276384+00:00",
+      "checked_at": "2027-01-01T09:41:58.071831+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 172529,
+      "data_age_seconds": 229512,
       "detail": {
-        "errors": [
-          "Jx8CO9GFGZU2AFBTBo432AFBTBo438_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2027-01-01 01:51:55', 'errors': []}",
-          "hd4KVC5N4yYCSLP51t6HCSLP51t6H4_3xcjcDDVDGKSVJmQFn: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2027-01-01 01:51:56', 'errors': []}",
-          "Jx8CO9GFGZU2AytGIYeb2AytGIYeb8_3nmugCitgMCAZO0wcs: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2027-01-01 01:51:56', 'errors': []}",
-          "8YQrR1IEI7MIBC6IogsdIBC6IogsdQ_391fhWgEXxrB4zqSXI: RuntimeError: Maishou detail failed: {'status': 'error', 'code': 300, 'message': '请求太频繁了，请稍后再试', 'data': None, 'currentTime': '2027-01-01 01:51:57', 'errors': []}"
-        ],
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v3/goods/detail (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7f0037aa3950>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
         "mapped_goods_id_b": "3nmugCitgMCAZO0wcs",
-        "observed_candidates": [],
-        "reason": "The verified Maishou stable identity could not be recovered. No other candidate was substituted."
+        "stage": "verified_mapping_detail"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-31T17:51:54.623807+00:00",
+      "last_checked_at": "2027-01-01T09:41:37.733981+00:00",
       "last_success_at": "2026-12-29T17:56:25.354114+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -30,14 +24,14 @@
       "shop": null,
       "source": "maishou",
       "source_product_id": null,
-      "source_status": "MAPPED_ENTITY_NOT_FOUND",
-      "status": "MAPPED_ENTITY_NOT_FOUND",
+      "source_status": "SOURCE_ERROR",
+      "status": "SOURCE_ERROR",
       "title": null
     },
     "cuktech_ad653c_tmall": {
       "accepted_sample": true,
       "canonical_sku": null,
-      "checked_at": "2026-12-31T17:52:00.505232+00:00",
+      "checked_at": "2027-01-01T09:42:02.164047+00:00",
       "confidence": "PRODUCT_PAGE_PRICE",
       "coupon": 0.0,
       "data_age_seconds": 0,
@@ -48,8 +42,8 @@
       },
       "effective_price": 108.0,
       "events": [],
-      "last_checked_at": "2026-12-31T17:51:54.623807+00:00",
-      "last_success_at": "2026-12-31T17:51:54.623807+00:00",
+      "last_checked_at": "2027-01-01T09:41:37.733981+00:00",
+      "last_success_at": "2027-01-01T09:41:37.733981+00:00",
       "monitoring_price": 108.0,
       "original_price": null,
       "platform": "taobao",
@@ -57,7 +51,7 @@
       "product_id": "cuktech_ad653c_tmall",
       "shop": "CUKTECH酷态科旗舰店",
       "source": "haodanku",
-      "source_product_id": "jB3PM3Rc0t077Q7sB0XCJte-OJzVevmu08Qg9z5JF8r",
+      "source_product_id": "qkp3r28u2txGyONtgNjuWt0-OJzVevmu08Qg9z5JF8r",
       "source_status": "OK",
       "status": "OK",
       "title": "【CUKTECH酷态科】PD快充65W氮化镓多口充电器BBJ"
@@ -65,17 +59,17 @@
     "vivo_x200s_12_512_jd": {
       "accepted_sample": false,
       "canonical_sku": null,
-      "checked_at": "2026-12-31T17:52:01.115772+00:00",
+      "checked_at": "2027-01-01T09:42:22.219780+00:00",
       "confidence": "UNVERIFIED",
       "coupon": null,
-      "data_age_seconds": 896589,
+      "data_age_seconds": 953572,
       "detail": {
-        "matched_search_candidates": 0,
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='appapi.maishou88.com', port=443): Max retries exceeded with url: /api/v1/homepage/searchList (Caused by ConnectTimeoutError(<HTTPSConnection(host='appapi.maishou88.com', port=443) at 0x7f0037aa0050>, 'Connection to appapi.maishou88.com timed out. (connect timeout=2.5)'))",
         "stage": "family_search"
       },
       "effective_price": null,
       "events": [],
-      "last_checked_at": "2026-12-31T17:51:54.623807+00:00",
+      "last_checked_at": "2027-01-01T09:41:37.733981+00:00",
       "last_success_at": "2026-12-21T08:48:44.845352+00:00",
       "monitoring_price": null,
       "original_price": null,
@@ -85,11 +79,11 @@
       "shop": null,
       "source": "maishou",
       "source_product_id": null,
-      "source_status": "NO_MATCH",
-      "status": "NO_MATCH",
+      "source_status": "SOURCE_ERROR",
+      "status": "SOURCE_ERROR",
       "title": null
     }
   },
-  "updated_at": "2026-12-31T17:51:54.623807+00:00",
+  "updated_at": "2027-01-01T09:41:37.733981+00:00",
   "version": 2
 }
