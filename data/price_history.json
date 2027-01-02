@@ -108,6 +108,18 @@
         "source": "maishou",
         "source_product_id": "Jx8AO9GFGZU2AyuK0bqr2AFBTBo438_3nmugCitgMCAZO0wcs",
         "status": "OK"
+      },
+      {
+        "canonical_sku": "100068768088",
+        "checked_at": "2027-01-02T09:02:41.316722+00:00",
+        "confidence": "EXACT_SKU_PRICE",
+        "effective_price": 70.2,
+        "monitoring_price": 70.2,
+        "price": 70.2,
+        "provider_stable_id": "3nmugCitgMCAZO0wcs",
+        "source": "maishou",
+        "source_product_id": "Jx8AO9GFGZU2AyfnPoDb2AFBTBo438_3nmugCitgMCAZO0wcs",
+        "status": "OK"
       }
     ],
     "cuktech_ad653c_tmall": [
@@ -187,6 +199,6 @@
       }
     ]
   },
-  "updated_at": "2026-12-29T09:27:27.881834+00:00",
+  "updated_at": "2027-01-02T09:02:41.316722+00:00",
   "version": 2
 }
